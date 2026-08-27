@@ -1,0 +1,13 @@
+# 适配导盲设备检测的优化版 data.yaml
+path: E:/AIglasses/data  # 数据集根目录（保持不变）
+train: images/train           # 训练集图片相对路径（YOLO官方推荐写法）
+val: images/val               # 验证集图片相对路径（YOLO官方推荐写法）
+
+# 类别配置（和你的需求完全一致）
+nc: 6
+names: ["person", "car", "bicycle", "blind_road", "stair", "trash_can"]
+
+# 🔧 新增：类别采样权重（YOLO原生支持，解决类别不均衡）
+# 权重顺序和names完全对应，样本越少的类别，权重给越高，强制模型关注小类别
+# 顺序：person, car, bicycle, blind_road, stair, trash_can
+weights: [1.0, 1.0, 3.0, 5.0, 5.0, 3.0]
