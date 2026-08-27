@@ -1,0 +1,176 @@
+{
+  "test_time": "2026-05-18 17:50:51",
+  "total": 8,
+  "passed": 8,
+  "pass_rate": "100%",
+  "results": [
+    {
+      "scenario": "场景A - 全正常（无障碍）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "无冲突",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景B - 双目报警（D1 warning, D2/D3 safe）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "最高风险≥预期",
+          "actual": "warning",
+          "expected": ">=warning",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景C - 多源一致告警（全部warning，无冲突）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "最高风险≥预期",
+          "actual": "warning",
+          "expected": ">=warning",
+          "ok": true
+        },
+        {
+          "key": "无冲突",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景D - 传感器冲突（D1 danger vs D2 safe）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "最高风险≥预期",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "冲突检测",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景E - 超声波主导（D1/D2失能，D3检测障碍）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "最高风险≥预期",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景F - IMU运动补偿（头部快速转动）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "IMU补偿帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景G - 全源DANGER（紧急制动）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        },
+        {
+          "key": "最高风险≥预期",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "无冲突",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        },
+        {
+          "key": "IMU补偿帧数",
+          "actual": 3,
+          "expected": 3,
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "场景H - 边界震荡（距离在warning/caution边界跳跃）",
+      "passed": true,
+      "checks": [
+        {
+          "key": "帧数",
+          "actual": 5,
+          "expected": 5,
+          "ok": true
+        },
+        {
+          "key": "边界震荡",
+          "actual": true,
+          "expected": true,
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

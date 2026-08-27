@@ -1,0 +1,13 @@
+配置名,帧同步(S1),置信度平滑(S2),空间注意力(A1),置信度注意力(A2),自适应加权(A3),匈牙利匹配(M1),mAP@0.5,精度,召回,FPS
+val_baseline,False,False,False,False,False,False,0.45,0.439,0.441,78.7
+val_S1_only,True,False,False,False,False,False,0.45,0.439,0.441,91.2
+val_S2_only,False,True,False,False,False,False,0.45,0.439,0.441,91.6
+val_A1_only,False,False,True,False,False,False,0.45,0.439,0.441,93.1
+val_A2_only,False,False,False,True,False,False,0.45,0.439,0.441,90.4
+val_A3_only,False,False,False,False,True,False,0.45,0.439,0.441,89.4
+val_M1_only,False,False,False,False,False,True,0.45,0.439,0.441,90.1
+val_S1S2,True,True,False,False,False,False,0.45,0.439,0.441,88.6
+val_A1A2,False,False,True,True,False,False,0.45,0.439,0.441,88.9
+val_S1S2M1,True,True,False,False,False,True,0.45,0.439,0.441,90.9
+val_A1A2A3,False,False,True,True,True,False,0.45,0.439,0.441,90.4
+val_all,True,True,True,True,True,True,0.45,0.439,0.441,91.5

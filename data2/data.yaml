@@ -1,0 +1,16 @@
+names:            #种类添加
+- Curb
+- Tactile paving
+- Red traffic light
+- Green traffic light
+- Car
+- Zebra crossing
+- Person
+- Motorcycle
+- Bus
+nc: 9
+path: E:\AIglasses\data
+train: "E:/AIglasses/data/images/train"
+train_ann: "E:/AIglasses/data/labels/train"
+val: "E:/AIglasses/data/images/val"
+val_ann: "E:/AIglasses/data/labels/val"

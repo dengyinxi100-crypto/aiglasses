@@ -1,0 +1,345 @@
+{
+  "test_time": "2026-05-18 18:35:47",
+  "version": "2.1",
+  "total": 14,
+  "passed": 14,
+  "pass_rate": "100%",
+  "results": [
+    {
+      "scenario": "A - All Clear (no obstacles)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "no_conflict",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "B - Stereo Warning (D1 warning, D2/D3 safe)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=warning",
+          "actual": "warning",
+          "expected": ">=warning",
+          "ok": true
+        },
+        {
+          "key": "conflict_detected",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "conflict_types",
+          "actual": "['warning_safe']",
+          "expected": "['warning_safe']",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "C - Consensus Warning (all warning, no conflict)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=warning",
+          "actual": "warning",
+          "expected": ">=warning",
+          "ok": true
+        },
+        {
+          "key": "no_conflict",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "D - danger vs safe Conflict (D1 danger, D2/D3 safe)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=warning",
+          "actual": "danger",
+          "expected": ">=warning",
+          "ok": true
+        },
+        {
+          "key": "conflict_detected",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "conflict_types",
+          "actual": "['danger_safe']",
+          "expected": "['danger_safe']",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "E - Ultrasonic Dominant (D1/D2 disabled, D3 detects)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=danger",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "F - IMU Motion Compensation (head turning)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "imu_active",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "G - All-Source DANGER (emergency brake)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=danger",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "no_conflict",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "imu_active",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "H - Boundary Oscillation (warning/caution threshold)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "5",
+          "expected": "5",
+          "ok": true
+        },
+        {
+          "key": "oscillation",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "I - ACCEL: Fast Approach Detection",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "5",
+          "expected": "5",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=danger",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "accel_alerts>=1",
+          "actual": "3",
+          "expected": ">=1",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "J - Conflict: danger vs warning",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=warning",
+          "actual": "danger",
+          "expected": ">=warning",
+          "ok": true
+        },
+        {
+          "key": "conflict_detected",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "conflict_types",
+          "actual": "['danger_safe', 'danger_warning', 'warning_safe']",
+          "expected": "['danger_warning', 'warning_safe']",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "K - Conflict: warning vs safe",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "conflict_detected",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "conflict_types",
+          "actual": "['warning_safe']",
+          "expected": "['warning_safe']",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "L - Triple Conflict: danger+warning+safe",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "3",
+          "expected": "3",
+          "ok": true
+        },
+        {
+          "key": "conflict_detected",
+          "actual": "True",
+          "expected": "True",
+          "ok": true
+        },
+        {
+          "key": "conflict_types",
+          "actual": "['danger_safe', 'danger_warning', 'warning_safe']",
+          "expected": "['danger_safe', 'danger_warning', 'warning_safe']",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "M - Hysteresis: danger->safe requires 3 safe frames",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "5",
+          "expected": "5",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=danger",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "hysteresis>=2",
+          "actual": "2",
+          "expected": ">=2",
+          "ok": true
+        }
+      ]
+    },
+    {
+      "scenario": "N - ACCEL Dominates (fast approach overrides safe)",
+      "passed": true,
+      "checks": [
+        {
+          "key": "frame_count",
+          "actual": "5",
+          "expected": "5",
+          "ok": true
+        },
+        {
+          "key": "max_risk>=danger",
+          "actual": "danger",
+          "expected": ">=danger",
+          "ok": true
+        },
+        {
+          "key": "accel_alerts>=1",
+          "actual": "3",
+          "expected": ">=1",
+          "ok": true
+        }
+      ]
+    }
+  ]
+}

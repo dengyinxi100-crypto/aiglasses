@@ -1,0 +1,40 @@
+# AI Glasses 导盲设备依赖
+# Python >= 3.8
+
+# 核心依赖
+ultralytics>=8.0.0
+opencv-python>=4.8.0
+opencv-contrib-python>=4.8.0
+numpy>=1.24.0
+pyttsx3>=2.90
+
+# PyTorch
+torch>=2.0.0
+torchvision>=0.15.0
+torchaudio>=2.0.0
+
+# Web 服务
+fastapi>=0.100.0
+uvicorn>=0.23.0
+websockets>=11.0.0
+flask>=2.3.0
+pyserial>=3.5
+
+# 音频处理
+pygame>=2.5.0
+pyaudio>=0.2.14
+sounddevice>=0.4.0
+
+# AI API
+openai>=1.0.0
+dashscope>=1.10.0
+
+# 计算机视觉
+mediapipe>=0.10.0
+
+# 实用工具
+pyyaml>=6.0
+pillow>=10.0.0
+matplotlib>=3.7.0
+scipy>=1.10.0
+requests>=2.28.0

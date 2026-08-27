@@ -1,0 +1,9 @@
+Curb
+Tactile paving
+Red traffic light
+Green traffic light
+Car
+Zebra crossing
+Person
+Motorcycle
+Bus

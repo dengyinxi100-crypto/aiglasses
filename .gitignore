@@ -1,0 +1,31 @@
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+build/
+dist/
+
+# ===== 虚拟环境（体积过大，不入库）=====
+venv/
+.venv/
+
+# ===== IDE =====
+.idea/
+.vscode/
+
+# ===== 环境变量（含密钥，绝不提交）=====
+.env
+
+# ===== 大体积数据集（GitHub 限制，不入库）=====
+data/
+# 但保留数据集配置说明
+!data/data.yaml
+
+# ===== 临时/系统文件 =====
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
